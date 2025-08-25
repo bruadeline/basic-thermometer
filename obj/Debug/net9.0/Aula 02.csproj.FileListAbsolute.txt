@@ -1,0 +1,28 @@
+C:\Users\bruna\OneDrive\Documents\Facul - ADS\Algoritmo e programação II\Aula 02\obj\Debug\net9.0\Aula 02.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bruna\OneDrive\Documents\Facul - ADS\Algoritmo e programação II\Aula 02\obj\Debug\net9.0\Aula 02.AssemblyInfoInputs.cache
+C:\Users\bruna\OneDrive\Documents\Facul - ADS\Algoritmo e programação II\Aula 02\obj\Debug\net9.0\Aula 02.AssemblyInfo.cs
+C:\Users\bruna\OneDrive\Documents\Facul - ADS\Algoritmo e programação II\Aula 02\obj\Debug\net9.0\Aula 02.csproj.CoreCompileInputs.cache
+C:\Users\bruna\OneDrive\Documents\Facul - ADS\Algoritmo e programação II\Aula 02\bin\Debug\net9.0\Aula 02.exe
+C:\Users\bruna\OneDrive\Documents\Facul - ADS\Algoritmo e programação II\Aula 02\bin\Debug\net9.0\Aula 02.deps.json
+C:\Users\bruna\OneDrive\Documents\Facul - ADS\Algoritmo e programação II\Aula 02\bin\Debug\net9.0\Aula 02.runtimeconfig.json
+C:\Users\bruna\OneDrive\Documents\Facul - ADS\Algoritmo e programação II\Aula 02\bin\Debug\net9.0\Aula 02.dll
+C:\Users\bruna\OneDrive\Documents\Facul - ADS\Algoritmo e programação II\Aula 02\bin\Debug\net9.0\Aula 02.pdb
+C:\Users\bruna\OneDrive\Documents\Facul - ADS\Algoritmo e programação II\Aula 02\obj\Debug\net9.0\Aula 02.dll
+C:\Users\bruna\OneDrive\Documents\Facul - ADS\Algoritmo e programação II\Aula 02\obj\Debug\net9.0\refint\Aula 02.dll
+C:\Users\bruna\OneDrive\Documents\Facul - ADS\Algoritmo e programação II\Aula 02\obj\Debug\net9.0\Aula 02.pdb
+C:\Users\bruna\OneDrive\Documents\Facul - ADS\Algoritmo e programação II\Aula 02\obj\Debug\net9.0\Aula 02.genruntimeconfig.cache
+C:\Users\bruna\OneDrive\Documents\Facul - ADS\Algoritmo e programação II\Aula 02\obj\Debug\net9.0\ref\Aula 02.dll
+C:\Users\bruna\OneDrive\Área de Trabalho\medidor-temperatura\obj\Debug\net9.0\Aula 02.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bruna\OneDrive\Área de Trabalho\medidor-temperatura\obj\Debug\net9.0\Aula 02.AssemblyInfoInputs.cache
+C:\Users\bruna\OneDrive\Área de Trabalho\medidor-temperatura\obj\Debug\net9.0\Aula 02.AssemblyInfo.cs
+C:\Users\bruna\OneDrive\Área de Trabalho\medidor-temperatura\obj\Debug\net9.0\Aula 02.csproj.CoreCompileInputs.cache
+C:\Users\bruna\OneDrive\Área de Trabalho\medidor-temperatura\obj\Debug\net9.0\Aula 02.dll
+C:\Users\bruna\OneDrive\Área de Trabalho\medidor-temperatura\obj\Debug\net9.0\refint\Aula 02.dll
+C:\Users\bruna\OneDrive\Área de Trabalho\medidor-temperatura\obj\Debug\net9.0\Aula 02.pdb
+C:\Users\bruna\OneDrive\Área de Trabalho\medidor-temperatura\bin\Debug\net9.0\Aula 02.exe
+C:\Users\bruna\OneDrive\Área de Trabalho\medidor-temperatura\bin\Debug\net9.0\Aula 02.deps.json
+C:\Users\bruna\OneDrive\Área de Trabalho\medidor-temperatura\bin\Debug\net9.0\Aula 02.runtimeconfig.json
+C:\Users\bruna\OneDrive\Área de Trabalho\medidor-temperatura\bin\Debug\net9.0\Aula 02.dll
+C:\Users\bruna\OneDrive\Área de Trabalho\medidor-temperatura\bin\Debug\net9.0\Aula 02.pdb
+C:\Users\bruna\OneDrive\Área de Trabalho\medidor-temperatura\obj\Debug\net9.0\Aula 02.genruntimeconfig.cache
+C:\Users\bruna\OneDrive\Área de Trabalho\medidor-temperatura\obj\Debug\net9.0\ref\Aula 02.dll
